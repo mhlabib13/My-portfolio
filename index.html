@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf1f6">
+  <meta name="description" content="Mehedi Hasan Labib — Software Engineering student and aspiring software developer.">
+  <title>Mehedi Hasan Labib | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="site-header">
+    <a class="brand" href="#home">ML<span>.</span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#learning">Learning Journey</a><a href="#education">Education</a><a href="#research">Interests</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="search-trigger" id="searchOpen">Search <kbd>⌘K</kbd></button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀️</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> SOFTWARE ENGINEERING STUDENT</div>
+        <h1>Building<br>Beyond<br><span>Possibilities.</span></h1>
+        <p>I’m learning to design and develop useful software experiences, web interfaces, and practical solutions to real-world problems.</p>
+        <a class="pill-button" href="#projects">Explore my work <b>↗</b></a>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-rings"></div>
+        <div class="photo-placeholder" id="photoPlaceholder">
+          <div class="avatar-monogram">ML</div>
+          <span>ADD YOUR PHOTO</span>
+        </div>
+        <img class="hero-photo" id="heroPhoto" src="assets/profile-hero.jpg" alt="Portrait of Mehedi Hasan Labib" onload="document.getElementById('photoPlaceholder').style.display='none'" onerror="this.style.display='none'">
+      </div>
+      <div class="hero-side-note">BUILDING THE<br>NEXT VERSION<br>IN PUBLIC</div>
+      <div class="hero-footer"><span>[ SYSTEM ACTIVE ]</span><span>DAFFODIL INTERNATIONAL UNIVERSITY • BANGLADESH</span><span>© <b id="year"></b></span></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-kicker">// 01. <span>PROFILE</span></div>
+      <div class="section-heading"><h2>About Me</h2><p>Software Engineering student at Daffodil International University.</p></div>
+      <h3 class="display-name">Mehedi Hasan Labib</h3>
+      <div class="about-layout">
+        <article class="panel about-main">
+          <p class="intro">I am a <strong>Software Engineering student at Daffodil International University</strong> with an interest in web development and building practical software applications.</p>
+          <p>I enjoy learning how software works, exploring new technologies, and turning ideas into working projects. Through academic coursework and hands-on practice, I am developing my skills in programming, frontend development, backend fundamentals, and database management.</p>
+          <p>My current focus is improving my development workflow, strengthening problem-solving skills, and building projects that help me learn by doing.</p>
+        </article>
+        <aside class="panel highlights">
+          <div class="mono blue">// CORE HIGHLIGHTS</div>
+          <ul><li>Software Engineering student at DIU</li><li>Interested in full-stack web development</li><li>Learning through academic and personal projects</li><li>Interested in practical problem-solving</li></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-kicker">// 02. <span>COMPETENCY METRICS</span></div>
+      <div class="section-heading"><h2>Skills &amp; Technical Proficiency</h2><p>Technologies and concepts I have studied or practiced.</p></div>
+      <div class="tabs" id="skillTabs">
+        <button class="tab active" data-skill="programming">Programming Languages</button>
+        <button class="tab" data-skill="frontend">Frontend</button>
+        <button class="tab" data-skill="backend">Backend</button>
+        <button class="tab" data-skill="database">Database</button>
+        <button class="tab" data-skill="soft">Soft Skills</button>
+      </div>
+      <div class="panel skill-panel">
+        <div class="skill-panel-head"><h3 id="skillTitle">Programming Languages</h3><p id="skillDesc">Programming foundations used in coursework and project development.</p></div>
+        <div class="skill-list" id="skillList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-kicker">// 03. <span>SELECTED WORK</span></div>
+      <div class="section-heading"><h2>Featured Projects</h2><p>Academic and practical software projects.</p></div>
+      <div class="project-controls">
+        <div class="tabs" id="projectTabs"><button class="tab active" data-filter="all">All</button><button class="tab" data-filter="web">Web</button><button class="tab" data-filter="academic">Academic</button></div>
+        <input id="projectSearch" type="search" placeholder="Search projects or tech...">
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card" data-category="web" data-search="campuswatt electricity energy dashboard flask python web database">
+          <div class="project-art campus-art"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><span>CampusWatt / Dashboard</span></div><div class="mock-body"><div class="mock-title">Energy Overview</div><div class="mock-metrics"><b>Buildings</b><b>Readings</b><b>Analytics</b></div><div class="mock-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="art-label">WEB APPLICATION · CAPSTONE</span></div>
+          <div class="project-content"><div class="project-meta"><span>FULL STACK CONCEPT</span><span>01 / 02</span></div><h3>CampusWatt</h3><p>A university electricity management web application for organizing manual meter readings, viewing building-wise consumption, and presenting energy insights through a dashboard.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python / Flask</span><span>Database</span></div><div class="project-foot"><span>Academic team project</span><span>↗</span></div></div>
+        </article>
+        <article class="project-card" data-category="academic" data-search="hotel reservation system java oop rooms customers bookings payments">
+          <div class="project-art hotel-art"><div class="hotel-symbol">H<span>R</span></div><div class="hotel-lines"></div><span class="art-label">OBJECT-ORIENTED PROGRAMMING</span></div>
+          <div class="project-content"><div class="project-meta"><span>JAVA · OOP</span><span>02 / 02</span></div><h3>Hotel Reservation System</h3><p>An academic Java project demonstrating object-oriented programming concepts through room, customer, booking, and payment management.</p><div class="chips"><span>Java</span><span>OOP</span><span>Classes</span><span>Constructors</span></div><div class="project-foot"><span>Course project</span><span>↗</span></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState">No matching projects found.</p>
+    </section>
+
+    <section class="section" id="learning">
+      <div class="section-kicker">// 04. <span>SKILL BUILDING</span></div>
+      <div class="section-heading"><h2>Learning Journey</h2><p>Growing through coursework, practice, and project work.</p></div>
+      <div class="panel journey-panel"><div class="journey-mark">↗</div><div><h3>Learning by building</h3><p>Currently strengthening programming fundamentals, web engineering, database concepts, and the process of developing and improving complete applications.</p><div class="journey-tags"><span>Practice</span><span>Build</span><span>Review</span><span>Improve</span></div></div></div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-kicker">// 05. <span>ACADEMIC BACKGROUND</span></div>
+      <div class="section-heading"><h2>Education</h2><p>My academic path in software engineering.</p></div>
+      <div class="panel education-panel"><div class="edu-top"><div><div class="mono blue">DAFFODIL INTERNATIONAL UNIVERSITY • DHAKA, BANGLADESH</div><h3>B.Sc. in Software Engineering</h3><p>Department of Software Engineering</p></div><span class="status">CURRENTLY STUDYING</span></div><div class="divider"></div><div class="mono muted">// RELEVANT COURSEWORK &amp; SUBJECTS</div><div class="course-grid"><span>Data Structures &amp; Algorithms</span><span>Object-Oriented Programming</span><span>Database Management Systems</span><span>Web Engineering</span><span>Software Testing</span><span>Operating Systems</span></div><p class="small-note">Currently pursuing undergraduate studies at Daffodil International University.</p></div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="section-kicker">// 06. <span>AREAS OF INTEREST</span></div>
+      <div class="section-heading"><h2>Research Interests</h2><p>Topics I am curious to explore further.</p></div>
+      <div class="interest-grid"><div class="panel interest"><b>01</b><h3>Web Engineering</h3><p>Building usable, responsive, and maintainable web applications.</p></div><div class="panel interest"><b>02</b><h3>Software Engineering</h3><p>Understanding software design, development processes, and quality.</p></div><div class="panel interest"><b>03</b><h3>Data &amp; Visualization</h3><p>Presenting information clearly to support better understanding.</p></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-kicker">// 07. <span>CONTACT &amp; SOCIALS</span></div>
+      <div class="section-heading"><h2>Get In Touch</h2><p>Feel free to connect via email or social channels.</p></div>
+      <div class="contact-wrap"><div class="panel email-panel"><div><div class="mono blue">// EMAIL ADDRESS</div><a id="emailText" href="mailto:mhlabib504@gmail.com">mhlabib504@gmail.com</a></div><button class="copy-btn" id="copyEmail">Copy Email</button></div><div class="social-heading mono muted">// SOCIAL PROFILES</div><div class="social-grid"><a class="panel social" href="https://github.com/mhlabib6969" target="_blank" rel="noreferrer"><b>GitHub</b><span>@mhlabib6969 ↗</span></a><a class="panel social" href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><b>LinkedIn</b><span>Add your profile ↗</span></a><a class="panel social" href="https://www.facebook.com/" target="_blank" rel="noreferrer"><b>Facebook</b><span>Add your profile ↗</span></a><a class="panel social" href="https://www.instagram.com/" target="_blank" rel="noreferrer"><b>Instagram</b><span>Add your profile ↗</span></a></div><a class="resume-btn" href="assets/resume.pdf" download>DOWNLOAD RESUME ↓</a></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home">ML<span>.</span></a><span>Designed &amp; built by Mehedi Hasan Labib</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <div class="search-modal" id="searchModal" aria-hidden="true"><div class="search-box"><div class="search-box-top"><span>QUICK NAVIGATION</span><button id="searchClose">ESC ✕</button></div><input id="globalSearch" type="text" placeholder="Search sections..."><div id="searchResults"></div></div></div>
+  <div class="toast" id="toast">Email copied</div>
+  <script src="script.js"></script>
+</body>
+</html>
